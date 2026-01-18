@@ -1,0 +1,35 @@
+# Dataset - too large for GitHub
+data/
+
+# Model files - too large
+model/
+*.h5
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+emotion_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test videos
+*.mp4
+*.avi
+*.mov
